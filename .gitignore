@@ -1,6 +1,6 @@
 **/*.log
 **/*.xunit
 **/*.pack
-**/*.tar
+**/*.tar hack
 **/Objects
 **/RTE/_**
